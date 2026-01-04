@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Rubik">
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  
+  <title>IP Address Tracker</title>
+
+</head>
+<body>
+  <div class="head">
+    <h1>IP Address Tracker</h1>
+
+    <div class="ipInput">
+      <input type="text" id="address" placeholder="Search for any IP address or domain">
+      <button id="searchbtn"><img src="./images/icon-arrow.svg" alt="search"></button>
+    </div>
+
+    <div class="ipResult">
+      <div class="result">
+        <span>IP ADDRESS</span>
+        <h2 id="ip"></h2>
+      </div>
+      <div class="result">
+        <span>LOCATION</span>
+        <h2 id="location"></h2>
+      </div>
+      <div class="result">
+        <span>TIMEZONE</span>
+        <h2 id="time"></h2>
+      </div>
+      <div class="result">
+        <span>ISP</span>
+        <h2 id="isp"></h2>
+      </div>
+    </div>
+  </div>
+
+  <div class="map" id="map"></div>
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">codewriter027</a>.
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
